@@ -1,0 +1,9 @@
+=========== MINI NMAP REPORT ===========
+
+Target: google.com
+Ports Scanned: 1-900
+
+OPEN PORTS & SERVICES:
+
+Port 80 -> Server: gws
+Port 443 -> Unknown Service
