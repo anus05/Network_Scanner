@@ -36,4 +36,4 @@ The project was built step-by-step starting from a basic port scanner and later 
 
 ---
 
-## 📂 Project Structure
+
